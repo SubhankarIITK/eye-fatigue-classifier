@@ -63,7 +63,7 @@ eye-fatigue-classifier/
 
 ```bash
 # 1. Clone and install
-git clone https://github.com/<your-username>/eye-fatigue-classifier.git
+git clone https://github.com/SubhankarIITK/eye-fatigue-classifier.git
 cd eye-fatigue-classifier
 pip install -r requirements.txt
 
